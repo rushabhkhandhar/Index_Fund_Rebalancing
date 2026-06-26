@@ -45,17 +45,6 @@
 
 ---
 
- Performance Results & Conclusion
-
-**Simulation Results (Oct 2020 – Dec 2024)**
-
-| Metric | Performance |
-| :--- | :--- |
-| **Initial Investment** | ₹10,000,000 (₹1 Crore) |
-| **Final Portfolio Value** | **₹26,174,242** (₹2.61 Crores) |
-| **Total Return** | **+161.74%** |
-| **Annualized Return (CAGR)** | **+37.29%** |
-| **Cash Management** | Avg. Cash: 12.56% (Efficiently Reinvested) |
 
 **Key Insights**
 *   **High Fidelity:** The simulation successfully tracked the post-2020 market rally with precision.
