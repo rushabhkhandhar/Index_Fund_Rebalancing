@@ -1,0 +1,41 @@
+
+FINAL NIFTY 50 INDEX FUND SIMULATION (2020-2024)
+===============================================
+
+SIMULATION SUMMARY
+------------------
+• Period: 2020-10-01 to 2024-12-31
+• Total Days: 1109
+• Duration: 3.04 years
+• Strategy: Market-cap weighted index tracking + individual stock swaps
+
+PORTFOLIO PERFORMANCE
+---------------------
+• Starting Value: ₹10,000,000.00
+• Ending Value: ₹26,174,242.16
+• Total Return: +161.74%
+• Annualized Return: +37.29%
+• Final Holdings: 47 symbols
+
+CASH MANAGEMENT
+---------------
+• Average Cash: 12.56%
+• Cash Reinvestment: Using official market-cap weights
+• Initial Deployment: Market-cap weighted allocation
+• Ongoing Threshold: 2.0%
+
+TRANSACTION SUMMARY
+-------------------
+• Total Transactions: 328
+• Initial Portfolio Created: YES
+• Dividend Reinvestments: 3
+
+REBALANCING APPROACH
+--------------------
+✅ First Event: Market-cap weighted portfolio creation (HDFC Bank 13.25%, etc.)
+✅ Subsequent Events: Individual stock swaps only
+✅ Dividend Reinvestment: Using official market-cap weights
+✅ True passive Nifty 50 index fund behavior achieved
+
+Generated: 2025-10-09 21:15:12
+Status: FINAL MARKET-CAP WEIGHTED IMPLEMENTATION

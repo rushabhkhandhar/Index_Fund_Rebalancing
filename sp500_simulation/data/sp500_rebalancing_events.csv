@@ -1,0 +1,110 @@
+Date,Added_Ticker,Added_Company,Removed_Ticker,Removed_Company,Event_Type,Action_Required,Notes
+2025-09-22,EME,EMCOR Group,ENPH,Enphase Energy,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2025-09-22,HOOD,Robinhood Markets,CZR,Caesars Entertainment,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2025-09-22,APP,AppLovin,MKTX,MarketAxess,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2025-08-28,IBKR,Interactive Brokers,WBA,Walgreens Boots Alliance,ACQUISITION,SELL_TO_CASH,Walgreens Boots Alliance acquired
+2025-07-23,SQ,Block Inc.,HES,Hess Corporation,ACQUISITION,SELL_TO_CASH,Hess Corporation acquired
+2025-07-18,TTD,The Trade Desk,ANSS,Ansys,ACQUISITION,SELL_TO_CASH,Ansys acquired
+2025-07-09,DDOG,Datadog,JNPR,Juniper Networks,ACQUISITION,SELL_TO_CASH,Juniper Networks acquired
+2025-05-19,COIN,Coinbase,DFS,Discover Financial,ACQUISITION,SELL_TO_CASH,Discover Financial acquired
+2025-03-24,DASH,DoorDash,BWA,BorgWarner,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2025-03-24,TKO,TKO Group Holdings,TFX,Teleflex,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2025-03-24,WSM,Williams-Sonoma,CE,Celanese,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2025-03-24,EXE,Expand Energy,FMC,FMC Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-12-23,APO,Apollo Global Management,QRVO,Qorvo,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-12-23,WDAY,Workday,AMTM,Amentum,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-12-23,LII,Lennox International,CTLT,Catalent,ACQUISITION,SELL_TO_CASH,Catalent acquired
+2024-11-26,TPL,Texas Pacific Land Corporation,MRO,Marathon Oil,ACQUISITION,SELL_TO_CASH,Marathon Oil acquired
+2024-10-01,,,,BBWI,OTHER,MANUAL_REVIEW,Bath & Body Works
+2024-09-30,AMTM,Amentum,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Amentum
+2024-09-23,PLTR,Palantir Technologies,AAL,American Airlines Group,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-09-23,DELL,Dell Technologies,ETSY,Etsy,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-09-23,ERIE,Erie Indemnity,BIO,Bio-Rad Laboratories,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-06-24,KKR,KKR,RHI,Robert Half,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-06-24,CRWD,CrowdStrike,CMA,Comerica,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-06-24,GDDY,GoDaddy,ILMN,Illumina,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-05-08,VST,Vistra,PXD,Pioneer Natural Resources,ACQUISITION,SELL_TO_CASH,Pioneer Natural Resources acquired
+2024-04-03,,,,XRAY,OTHER,MANUAL_REVIEW,Dentsply Sirona
+2024-04-03,,,,VFC,OTHER,MANUAL_REVIEW,VF Corporation
+2024-04-02,GEV,GE Vernova,,,SPINOFF,RECEIVE_SHARES,Spin-off creating GE Vernova
+2024-04-01,SOLV,Solventum,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Solventum
+2024-03-18,SMCI,Supermicro,WHR,Whirlpool Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2024-03-18,DECK,Deckers Brands,ZION,Zions Bancorporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-12-18,UBER,Uber,SEE,Sealed Air,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-12-18,JBL,Jabil,ALK,Alaska Air Group,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-12-18,BLDR,Builders FirstSource,SEDG,SolarEdge,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-10-18,HUBB,Hubbell,OGN,Organon & Co,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-10-18,LULU,Lululemon Athletica,ATVI,Activision Blizzard,ACQUISITION,SELL_TO_CASH,Activision Blizzard acquired
+2023-10-03,,,,DXC,OTHER,MANUAL_REVIEW,DXC Technology
+2023-10-02,VLTO,Veralto,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Veralto
+2023-09-18,BX,Blackstone,LNC,Lincoln National Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-09-18,ABNB,Airbnb,NWL,Newell Brands,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-08-25,KVUE,Kenvue,AAP,Advance Auto Parts,SPLIT_OFF,RECEIVE_SHARES,Split-off of Kenvue
+2023-06-20,PANW,Palo Alto Networks,DISH,Dish Network,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-05-04,AXON,Axon Enterprise,FRC,First Republic Bank,BANKRUPTCY,TOTAL_LOSS,First Republic Bank FDIC receivership/bankruptcy
+2023-03-20,FICO,Fair Isaac,LUMN,Lumen Technologies,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2023-03-15,BG,Bunge Global,SBNY,Signature Bank,BANKRUPTCY,TOTAL_LOSS,Signature Bank FDIC receivership/bankruptcy
+2023-03-15,PODD,Insulet Corporation,SIVB,SVB Financial Group,BANKRUPTCY,TOTAL_LOSS,SVB Financial Group FDIC receivership/bankruptcy
+2023-01-05,,,,VNO,OTHER,MANUAL_REVIEW,Vornado Realty Trust
+2023-01-04,GEHC,GE HealthCare,,,SPINOFF,RECEIVE_SHARES,Spin-off creating GE HealthCare
+2022-12-22,STLD,Steel Dynamics,ABMD,Abiomed,ACQUISITION,SELL_TO_CASH,Abiomed acquired
+2022-12-19,FSLR,First Solar,FBHS,Fortune Brands Home & Security,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2022-12-19,,,,MBC,OTHER,MANUAL_REVIEW,MasterBrand
+2022-12-15,MBC,MasterBrand,,,SPINOFF,RECEIVE_SHARES,Spin-off creating MasterBrand
+2022-11-01,ACGL,Arch Capital Group,TWTR,Twitter,ACQUISITION,SELL_TO_CASH,Twitter acquired
+2022-10-12,TRGP,Targa Resources,NLSN,Nielsen Holdings,ACQUISITION,SELL_TO_CASH,Nielsen Holdings acquired
+2022-10-03,PCG,PG&E Corporation,CTXS,Citrix Systems,ACQUISITION,SELL_TO_CASH,Citrix Systems acquired
+2022-10-03,EQT,EQT Corporation,DRE,Duke Realty,ACQUISITION,SELL_TO_CASH,Duke Realty acquired
+2022-09-19,CSGP,CoStar Group,PVH,PVH Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2022-09-19,INVH,Invitation Homes,PENN,Penn Entertainment,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2022-06-21,,,,UA,OTHER,MANUAL_REVIEW,Under Armour Class C
+2022-06-21,KDP,Keurig Dr Pepper,UAA,Under Armour Class A,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2022-06-21,ON,ON Semiconductor,IPGP,IPG Photonics,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2022-06-08,VICI,Vici Properties,CERN,Cerner Corporation,ACQUISITION,SELL_TO_CASH,Cerner Corporation acquired
+2022-04-11,WBD,Warner Bros Discovery,DISCA,Discovery Inc Class A,MERGER,SELL_TO_CASH,Merger involving Discovery Inc Class A
+2022-04-11,,,,DISCK,OTHER,MANUAL_REVIEW,Discovery Inc Class K
+2022-04-04,CPT,Camden Property Trust,PBCT,People's United Financial,ACQUISITION,SELL_TO_CASH,People's United Financial acquired
+2022-03-02,MOH,Molina Healthcare,INFO,IHS Markit,ACQUISITION,SELL_TO_CASH,IHS Markit acquired
+2022-02-15,NDSN,Nordson Corporation,XLNX,Xilinx,ACQUISITION,SELL_TO_CASH,Xilinx acquired
+2022-02-03,,,,GPS,OTHER,MANUAL_REVIEW,Gap Inc
+2022-02-02,CEG,Constellation Energy,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Constellation Energy
+2021-12-20,SBNY,Signature Bank,LEG,Leggett & Platt,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-12-20,SEDG,SolarEdge,HBI,Hanesbrands,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-12-20,FDS,FactSet,WU,Western Union,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-12-14,EPAM,EPAM Systems,KSU,Kansas City Southern,ACQUISITION,SELL_TO_CASH,Kansas City Southern acquired
+2021-09-20,MTCH,Match Group,PRGO,Perrigo Company,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-09-20,DAY,Ceridian,UNM,Unum Group,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-09-20,BRO,Brown & Brown,NOV,Nov Inc,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-08-30,TECH,Bio-Techne,MXIM,Maxim Integrated,ACQUISITION,SELL_TO_CASH,Maxim Integrated acquired
+2021-07-21,MRNA,Moderna,ALXN,Alexion Pharmaceuticals,ACQUISITION,SELL_TO_CASH,Alexion Pharmaceuticals acquired
+2021-06-04,,,,HFC,OTHER,MANUAL_REVIEW,HollyFrontier Corporation
+2021-06-03,OGN,Organon & Co,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Organon & Co
+2021-05-14,CRL,Charles River Laboratories,FLIR,FLIR Systems,ACQUISITION,SELL_TO_CASH,FLIR Systems acquired
+2021-04-20,PTC,PTC Inc,VAR,Varian Medical Systems,ACQUISITION,SELL_TO_CASH,Varian Medical Systems acquired
+2021-03-22,NXPI,NXP Semiconductors,FLS,Flowserve Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-03-22,PENN,Penn National Gaming,SLG,SL Green Realty,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-03-22,GNRC,Generac Holdings,XRX,Xerox Holdings,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-03-22,CZR,Caesars Entertainment,VNT,Vontier Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2021-02-12,MPWR,Monolithic Power Systems,FTI,TechnipFMC,SPINOFF,RECEIVE_SHARES,Spin-off creating Monolithic Power Systems
+2021-01-21,TRMB,Trimble,CXO,Concho Resources,ACQUISITION,SELL_TO_CASH,Concho Resources acquired
+2021-01-07,ENPH,Enphase Energy,TIF,Tiffany & Co,ACQUISITION,SELL_TO_CASH,Tiffany & Co acquired
+2020-12-21,TSLA,Tesla,AIV,Apartment Investment & Management,SPINOFF,RECEIVE_SHARES,Spin-off creating Tesla
+2020-10-12,,,,NBL,OTHER,MANUAL_REVIEW,Noble Energy
+2020-10-09,VNT,Vontier,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Vontier
+2020-10-07,POOL,Pool Corporation,ETFC,E*Trade,ACQUISITION,SELL_TO_CASH,E*Trade acquired
+2020-09-21,ETSY,Etsy,HRB,H&R Block,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-09-21,TER,Teradyne,COTY,Coty Inc,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-09-21,CTLT,Catalent,KSS,Kohl's Corporation,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-06-22,BIO,Bio-Rad Laboratories,ADS,Alliance Data Systems,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-06-22,TDY,Teledyne Technologies,HOG,Harley-Davidson,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-06-22,TYL,Tyler Technologies,JWN,Nordstrom,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-05-22,WST,West Pharmaceutical Services,HP,Helmerich & Payne,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-05-12,DPZ,Domino's Pizza,CPRI,Capri Holdings,MARKET_CAP_CHANGE,SWAP,Market capitalization driven replacement
+2020-05-12,DXCM,Dexcom,AGN,Allergan,ACQUISITION,SELL_TO_CASH,Allergan acquired
+2020-04-06,,,,M,OTHER,MANUAL_REVIEW,Macy's Inc
+2020-04-06,,,,RTN,OTHER,MANUAL_REVIEW,Raytheon Company
+2020-04-03,OTIS,Otis Worldwide,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Otis Worldwide
+2020-04-03,CARR,Carrier Global,,,SPINOFF,RECEIVE_SHARES,Spin-off creating Carrier Global
+2020-04-01,HWM,Howmet Aerospace,ARNC,Arconic Inc,OTHER,MANUAL_REVIEW,Corporate separation
+2020-03-02,IR,Ingersoll Rand,XEC,Cimarex Energy,OTHER,MANUAL_REVIEW,Business combination with Gardner Denver
+2020-01-28,PAYC,Paycom Software,WCG,WellCare Health Plans,ACQUISITION,SELL_TO_CASH,WellCare Health Plans acquired

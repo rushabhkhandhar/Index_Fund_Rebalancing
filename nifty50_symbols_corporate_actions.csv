@@ -1,0 +1,402 @@
+SYMBOL,COMPANY NAME,SERIES,PURPOSE,FACE VALUE,EX-DATE,RECORD DATE,BOOK CLOSURE START DATE,BOOK CLOSURE END DATE,FILE_START_DATE,FILE_END_DATE,SOURCE_FILE,EX-DATE_PARSED
+ADANIENT,Adani Enterprises Limited,EQ, Dividend - Re 1 Per Share,1,01-Jul-2021,02-Jul-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-01
+ADANIENT,Adani Enterprises Limited,EQ,Dividend - Re 1 Per Share,1,14-Jul-2022,15-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-14
+ADANIENT,Adani Enterprises Limited,EQ,Dividend - Rs 1.20 Per Share,1,07-Jul-2023,07-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-07
+ADANIENT,Adani Enterprises Limited,EQ,Dividend - Rs 1.30 Per Share,1,14-Jun-2024,14-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-14
+ADANIENT,Adani Enterprises Limited,EQ,Dividend - Rs 1.30 Per Share,1,13-Jun-2025,13-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-13
+ADANIPORTS,Adani Ports and Special Economic Zone Limited,EQ, Dividend - Rs 5 Per Sh,2,24-Jun-2021,25-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-24
+ADANIPORTS,Adani Ports and Special Economic Zone Limited,EQ,Dividend - Rs 5 Per Share,2,14-Jul-2022,15-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-14
+ADANIPORTS,Adani Ports and Special Economic Zone Limited,EQ,Dividend - Rs 5 Per Share,2,28-Jul-2023,28-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-28
+ADANIPORTS,Adani Ports and Special Economic Zone Limited,EQ,Dividend - Rs 6 Per Share,2,14-Jun-2024,14-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-14
+ADANIPORTS,Adani Ports and Special Economic Zone Limited,EQ,Dividend - Rs 7 Per Share,2,13-Jun-2025,13-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-13
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ, Annual General Meeting/Dividend - Rs 3 Per Share,5,18-Aug-2021,-,21-Aug-2021,31-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-18
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Annual General Meeting/Dividend - Rs 11.75 Per Share,5,18-Aug-2022,-,20-Aug-2022,25-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-18
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Interim Dividend - Rs  6 Per Share,5,24-Feb-2023,24-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-24
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Annual General Meeting/Dividend - Rs 9 Per Share,5,18-Aug-2023,19-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-18
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Interim Dividend - Rs  6 Per Share,5,20-Feb-2024,20-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-20
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Annual General Meeting/Dividend - Rs 10 Per Share,5,16-Aug-2024,17-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-16
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Interim Dividend - Rs 9 Per Share,5,14-Feb-2025,15-Feb-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-02-14
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,EQ,Dividend - Rs 10 Per Share,5,19-Aug-2025,19-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-19
+ASIANPAINT,Asian Paints Limited,EQ, Interim Dividend - Rs 3.35 Per Share,1,28-Oct-2020,30-Oct-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-28
+ASIANPAINT,Asian Paints Limited,EQ, Dividend - Rs 14.50 Per Sh,1,10-Jun-2021,11-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-10
+ASIANPAINT,Asian Paints Limited,EQ, Interim Dividend - Rs 3.65 Per Share,1,28-Oct-2021,29-Oct-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-10-28
+ASIANPAINT,Asian Paints Limited,EQ,Dividend - Rs 15.50 Per Share,1,09-Jun-2022,10-Jun-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-09
+ASIANPAINT,Asian Paints Limited,EQ,Interim Dividend - Rs 4.40 Per Share,1,31-Oct-2022,01-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-10-31
+ASIANPAINT,Asian Paints Limited,EQ,Dividend - Rs 21.25 Per Share,1,09-Jun-2023,09-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-09
+ASIANPAINT,Asian Paints Limited,EQ,Interim Dividend - Rs 5.15 Per Share,1,03-Nov-2023,03-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-03
+ASIANPAINT,Asian Paints Limited,EQ,Dividend - Rs 28.15 Per Share,1,11-Jun-2024,11-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-11
+ASIANPAINT,Asian Paints Limited,EQ,Interim Dividend - Rs 4.25 Per Share,1,19-Nov-2024,19-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-11-19
+ASIANPAINT,Asian Paints Limited,EQ,Dividend - Rs 20.55 Per Share,1,10-Jun-2025,10-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-10
+AXISBANK,Axis Bank Limited,EQ,Dividend - Rs 1 Per Share,2,07-Jul-2022,08-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-07
+AXISBANK,Axis Bank Limited,EQ,Dividend - Re 1 Per Share,2,07-Jul-2023,07-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-07
+AXISBANK,Axis Bank Limited,EQ,Dividend - Re 1 Per Share,2,12-Jul-2024,12-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-12
+AXISBANK,Axis Bank Limited,EQ,Dividend - Re 1 Per Sh,2,04-Jul-2025,04-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-04
+BAJAJ-AUTO,Bajaj Auto Limited,EQ, Annual General Meeting/Dividend - Rs 140 Per Share,10,08-Jul-2021,-,10-Jul-2021,22-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-08
+BAJAJ-AUTO,Bajaj Auto Limited,EQ,Dividend - Rs 140 Per Share,10,30-Jun-2022,01-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-30
+BAJAJ-AUTO,Bajaj Auto Limited,EQ,Dividend - Rs 140 Per Share,10,30-Jun-2023,30-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-30
+BAJAJ-AUTO,Bajaj Auto Limited,EQ,Buy Back,10,29-Feb-2024,29-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-29
+BAJAJ-AUTO,Bajaj Auto Limited,EQ,Dividend - Rs 80 Per Share,10,14-Jun-2024,14-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-14
+BAJAJ-AUTO,Bajaj Auto Limited,EQ,Dividend - Rs 210 Per Share,10,20-Jun-2025,20-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-20
+BAJAJFINSV,Bajaj Finserv Limited,EQ, Annual General Meeting/Dividend - Rs 3 Per Share,1,08-Jul-2021,-,10-Jul-2021,21-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-08
+BAJAJFINSV,Bajaj Finserv Limited,EQ,Dividend - Rs 4 Per Share,1,30-Jun-2022,01-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-30
+BAJAJFINSV,Bajaj Finserv Limited,EQ,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,1,13-Sep-2022,14-Sep-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-09-13
+BAJAJFINSV,Bajaj Finserv Limited,EQ,Bonus 1:1,1,13-Sep-2022,14-Sep-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-09-13
+BAJAJFINSV,Bajaj Finserv Limited,EQ,Dividend - Rs 0.80 Per Share,1,30-Jun-2023,30-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-30
+BAJAJFINSV,Bajaj Finserv Limited,EQ,Dividend - Re 1 Per Share,1,21-Jun-2024,21-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-21
+BAJAJFINSV,Bajaj Finserv Limited,EQ,Dividend - Re 1 Per Share,1,27-Jun-2025,27-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-27
+BAJFINANCE,Bajaj Finance Limited,EQ, Annual General Meeting/Dividend - Rs 10 Per Share,1,08-Jul-2021,-,10-Jul-2021,20-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-08
+BAJFINANCE,Bajaj Finance Limited,EQ,Dividend - Rs 20 Per Share,1,30-Jun-2022,01-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-30
+BAJFINANCE,Bajaj Finance Limited,EQ,Dividend - Rs 30 Per Share,1,30-Jun-2023,30-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-30
+BAJFINANCE,Bajaj Finance Limited,EQ,Dividend - Rs 36 Per Share,1,21-Jun-2024,21-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-21
+BAJFINANCE,Bajaj Finance Limited,EQ,Special Dividend - Rs 12 Per Share,1,09-May-2025,09-May-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-05-09
+BAJFINANCE,Bajaj Finance Limited,EQ,Dividend - Rs 44 Per Share,1,30-May-2025,30-May-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-05-30
+BAJFINANCE,Bajaj Finance Limited,EQ,Bonus 4:1,1,16-Jun-2025,16-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-16
+BAJFINANCE,Bajaj Finance Limited,EQ,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share,1,16-Jun-2025,16-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-16
+BEL,Bharat Electronics Limited,EQ, Interim Dividend - Rs 1.40 Per Share,1,08-Feb-2021,09-Feb-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-02-08
+BEL,Bharat Electronics Limited,EQ, Interim Dividend - Rs 1.40  Per Share,1,23-Mar-2021,24-Mar-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-03-23
+BEL,Bharat Electronics Limited,EQ, Annual General Meeting/Dividend - Rs 1.20 Per Share,1,14-Sep-2021,-,16-Sep-2021,19-Sep-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-14
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Rs 1.50 Per Share,1,09-Feb-2022,10-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-09
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Rs 1.50 Per Share,1,24-Mar-2022,26-Mar-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-03-24
+BEL,Bharat Electronics Limited,EQ,Annual General Meeting/Dividend - Rs 1.50 Per Share,1,08-Aug-2022,-,11-Aug-2022,14-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-08
+BEL,Bharat Electronics Limited,EQ,Bonus 2:1,1,15-Sep-2022,16-Sep-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-09-15
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Re 0.60 Per Share,1,10-Feb-2023,10-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-10
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Rs 0.60 Per Share,1,24-Mar-2023,25-Mar-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-03-24
+BEL,Bharat Electronics Limited,EQ,Annual General Meeting/Dividend - Re 0.60 Per Share,1,17-Aug-2023,-,18-Aug-2023,20-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-17
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Re 0.70 Per Share,1,09-Feb-2024,10-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-09
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Re 0.70 Per Share,1,22-Mar-2024,23-Mar-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-03-22
+BEL,Bharat Electronics Limited,EQ,Annual General Meeting/Dividend - Re 0.80 Per Share,1,14-Aug-2024,-,16-Aug-2024,18-Aug-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-14
+BEL,Bharat Electronics Limited,EQ,Interim Dividend - Rs 1.5 Per Share,1,11-Mar-2025,11-Mar-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-03-11
+BEL,Bharat Electronics Limited,EQ,Dividend - Rs 0.90 Per Share,1,14-Aug-2025,14-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-14
+BHARTIARTL,Bharti Airtel Limited,EQ, Rights 1:14 @ Premium Rs 530/-,5,27-Sep-2021,28-Sep-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-27
+BHARTIARTL,Bharti Airtel Limited,EQ,Dividend - Rs 3 Per Share,5,01-Aug-2022,02-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-01
+BHARTIARTL,Bharti Airtel Limited,EQ,Dividend - Rs 4 Per Share,5,11-Aug-2023,11-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-11
+BHARTIARTL,Bharti Airtel Limited,EQ,Dividend - Rs 8 Per Share,5,07-Aug-2024,07-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-07
+BHARTIARTL,Bharti Airtel Limited,EQ,Dividend - Rs 16 Per Share,5,18-Jul-2025,18-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-18
+CIPLA,Cipla Limited,EQ, Annual General Meeting/Dividend - Rs 5 Per Share,2,09-Aug-2021,-,11-Aug-2021,25-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-09
+CIPLA,Cipla Limited,EQ,Dividend - Rs 5 Per Share,2,08-Aug-2022,10-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-08
+CIPLA,Cipla Limited,EQ,Dividend - Rs 8.50 Per Share,2,21-Jul-2023,21-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-21
+CIPLA,Cipla Limited,EQ,Dividend - Rs 13 Per Share,2,02-Aug-2024,02-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-02
+CIPLA,Cipla Limited,EQ,Dividend - Rs 13 Per Share/Special Dividend - Rs 3 Per Share,2,27-Jun-2025,27-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-27
+COALINDIA,Coal India Limited,EQ, Interim Dividend - Rs 7.50 Per Share,10,19-Nov-2020,20-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-11-19
+COALINDIA,Coal India Limited,EQ, Interim Dividend - Rs 5 Per Share,10,15-Mar-2021,16-Mar-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-03-15
+COALINDIA,Coal India Limited,EQ, Dividend - Rs 3.50 Per Share,10,02-Sep-2021,03-Sep-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-02
+COALINDIA,Coal India Limited,EQ, Interim Dividend - Rs 9 Per Sh,10,06-Dec-2021,07-Dec-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-12-06
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 5 Per Share,10,21-Feb-2022,22-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-21
+COALINDIA,Coal India Limited,EQ,Dividend - Rs 3 Per Share,10,11-Aug-2022,12-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-11
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 15 Per Share,10,15-Nov-2022,16-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-11-15
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 5.25 Per Share,10,08-Feb-2023,08-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-08
+COALINDIA,Coal India Limited,EQ,Dividend - Rs 4 Per Share,10,18-Aug-2023,18-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-18
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 15.25 Per Share,10,21-Nov-2023,21-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-21
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 5.25 Per Share,10,20-Feb-2024,20-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-20
+COALINDIA,Coal India Limited,EQ,Dividend - Rs 5 Per Share,10,16-Aug-2024,16-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-16
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 15.75 Per Share,10,05-Nov-2024,05-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-11-05
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 5.60 Per Share,10,31-Jan-2025,31-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-31
+COALINDIA,Coal India Limited,EQ,Interim Dividend - Rs 5.50 Per Share,10,06-Aug-2025,06-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-06
+COALINDIA,Coal India Limited,EQ,Dividend - Rs 5.15 Per Share,10,21-Aug-2025,21-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-21
+DRREDDY,Dr. Reddy's Laboratories Limited,EQ, Annual General Meeting/Dividend - Rs 25 Per Share,1,09-Jul-2021,-,13-Jul-2021,15-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-09
+DRREDDY,Dr. Reddy's Laboratories Limited,EQ,Annual General Meeting/Dividend - Rs 30 Per Share,1,11-Jul-2022,-,13-Jul-2022,15-Jul-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-11
+DRREDDY,Dr. Reddy's Laboratories Limited,EQ,Annual General Meeting/Dividend - Rs 40 Per Share,1,11-Jul-2023,-,12-Jul-2023,14-Jul-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-11
+DRREDDY,Dr. Reddy's Laboratories Limited,EQ,Annual General Meeting/Dividend - Rs 40 Per Share,1,16-Jul-2024,-,17-Jul-2024,19-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-16
+DRREDDY,Dr. Reddy's Laboratories Limited,EQ,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,1,28-Oct-2024,28-Oct-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-28
+DRREDDY,Dr. Reddy's Laboratories Limited,EQ,Dividend - Rs 8 Per Share,1,10-Jul-2025,10-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-10
+EICHERMOT,Eicher Motors Limited,EQ, Annual General Meeting/Dividend - Rs 17 Per Share,1,09-Aug-2021,-,11-Aug-2021,17-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-09
+EICHERMOT,Eicher Motors Limited,EQ,Annual General Meeting/Dividend - Rs 21 Per Share,1,12-Aug-2022,-,18-Aug-2022,24-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-12
+EICHERMOT,Eicher Motors Limited,EQ,Annual General Meeting/Dividend - Rs  37 Per Share,1,14-Aug-2023,-,17-Aug-2023,23-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-14
+EICHERMOT,Eicher Motors Limited,EQ,Dividend - Rs 51 Per Share,1,07-Aug-2024,07-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-07
+EICHERMOT,Eicher Motors Limited,EQ,Dividend - Rs 70 Per Share,1,01-Aug-2025,01-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-01
+GRASIM,Grasim Industries Limited,EQ, Annual General Meeting/Dividend - Rs 5  Per Share/ Special Dividend - Rs 4 Per Share,2,12-Aug-2021,-,14-Aug-2021,27-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-12
+GRASIM,Grasim Industries Limited,EQ,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,2,11-Aug-2022,-,13-Aug-2022,29-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-11
+GRASIM,Grasim Industries Limited,EQ,Annual General Meeting/Dividend - Rs 10 Per Share,2,11-Aug-2023,-,12-Aug-2023,25-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-11
+GRASIM,Grasim Industries Limited,EQ,Rights 6:179 @ Premium Rs 1810/-,2,10-Jan-2024,10-Jan-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-01-10
+GRASIM,Grasim Industries Limited,EQ,Annual General Meeting/Dividend - Rs 10 Per Share,2,06-Aug-2024,-,07-Aug-2024,20-Aug-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-06
+GRASIM,Grasim Industries Limited,EQ,Dividend - Rs 10 Per Share,2,12-Aug-2025,12-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-12
+HCLTECH,HCL Technologies Limited,EQ, Interim Dividend - Rs 4 Per Share,2,22-Oct-2020,24-Oct-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-22
+HCLTECH,HCL Technologies Limited,EQ, Interim Dividend - Rs 4 Per Share,2,21-Jan-2021,23-Jan-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-01-21
+HCLTECH,HCL Technologies Limited,EQ, Interim Dividend - Rs 6 Per Share Special Interim Dividend - Rs 10 Per Share,2,29-Apr-2021,01-May-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-04-29
+HCLTECH,HCL Technologies Limited,EQ, Interim Dividend - Rs 6 Per Share,2,27-Jul-2021,28-Jul-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-27
+HCLTECH,HCL Technologies Limited,EQ, Interm Dividend - Rs 10 Per Share,2,21-Oct-2021,23-Oct-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-10-21
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 10 Per Share,2,20-Jan-2022,22-Jan-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-01-20
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend Rs 18 Per Share,2,28-Apr-2022,29-Apr-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-04-28
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend- Rs 10 Per Share,2,19-Jul-2022,20-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-19
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 10 Per Share,2,19-Oct-2022,20-Oct-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-10-19
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 10 Per Share,2,19-Jan-2023,20-Jan-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-01-19
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 18 Per Share,2,28-Apr-2023,28-Apr-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-04-28
+HCLTECH,HCL Technologies Limited,EQ,Dividend - Rs 10 Per Share,2,20-Jul-2023,20-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-20
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 12 Per Share,2,20-Oct-2023,20-Oct-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-10-20
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 12 Per Share,2,19-Jan-2024,20-Jan-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-01-19
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 18 Per Share,2,07-May-2024,07-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-07
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 12 Per Share,2,23-Jul-2024,23-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-23
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 12 Per Share,2,22-Oct-2024,22-Oct-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-22
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 12 Per Share Special Dividend - Rs 6 Per Share,2,17-Jan-2025,17-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-17
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 18 Per Share,2,28-Apr-2025,28-Apr-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-04-28
+HCLTECH,HCL Technologies Limited,EQ,Interim Dividend - Rs 12 Per Share,2,18-Jul-2025,18-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-18
+HDFCBANK,HDFC Bank Limited,EQ, Dividend - Rs 6.50 Per Share,1,29-Jun-2021,30-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-29
+HDFCBANK,HDFC Bank Limited,EQ,Dividend - Rs 15.50 Per Share,1,12-May-2022,13-May-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-12
+HDFCBANK,HDFC Bank Limited,EQ,Dividend - Rs 19 Per Share,1,16-May-2023,16-May-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-05-16
+HDFCBANK,HDFC Bank Limited,EQ,Dividend - Rs 19.50 Per Share,1,10-May-2024,10-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-10
+HDFCBANK,HDFC Bank Limited,EQ,Dividend - Rs 22 Per Share,1,27-Jun-2025,27-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-27
+HDFCBANK,HDFC Bank Limited,EQ,Special Dividend - Rs 5 Per Share,1,25-Jul-2025,25-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-25
+HDFCBANK,HDFC Bank Limited,EQ,Bonus 1:1,1,26-Aug-2025,27-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-26
+HDFCLIFE,HDFC Life Insurance Company Limited,EQ, Dividend - Rs 2.02 Per Sh,10,30-Jun-2021,01-Jul-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-30
+HDFCLIFE,HDFC Life Insurance Company Limited,EQ,Dividend - Rs 1.70 Per Share,10,31-May-2022,01-Jun-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-31
+HDFCLIFE,HDFC Life Insurance Company Limited,EQ,Dividend - Rs 1.90 Per Share,10,16-Jun-2023,16-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-16
+HDFCLIFE,HDFC Life Insurance Company Limited,EQ,Dividend - Rs 2 Per Share,10,21-Jun-2024,21-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-21
+HDFCLIFE,HDFC Life Insurance Company Limited,EQ,Dividend - Rs 2.10 Per Share,10,20-Jun-2025,20-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-20
+HINDALCO,Hindalco Industries Limited,EQ, Annual General Meeting/Dividend - Rs 3 Per Share,1,12-Aug-2021,-,17-Aug-2021,23-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-12
+HINDALCO,Hindalco Industries Limited,EQ,Annual General Meeting/Dividend - Rs 4 Per Share,1,11-Aug-2022,-,16-Aug-2022,22-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-11
+HINDALCO,Hindalco Industries Limited,EQ,Annual General Meeting/Dividend - Rs  3 Per Share,1,14-Aug-2023,-,16-Aug-2023,22-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-14
+HINDALCO,Hindalco Industries Limited,EQ,Annual General Meeting/Dividend - Rs 3.5 Per Share,1,09-Aug-2024,09-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-09
+HINDALCO,Hindalco Industries Limited,EQ,Dividend - Rs 5 Per Share,1,08-Aug-2025,08-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-08
+HINDUNILVR,Hindustan Unilever Limited,EQ, Interim Dividend - Rs 14 Per Share,1,28-Oct-2020,29-Oct-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-28
+HINDUNILVR,Hindustan Unilever Limited,EQ, Annual General Meeting/Dividend - Rs 17  Per Sh,1,14-Jun-2021,-,16-Jun-2021,22-Jun-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-14
+HINDUNILVR,Hindustan Unilever Limited,EQ, Interim Dividend - Rs 15 Per Share,1,26-Oct-2021,27-Oct-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-10-26
+HINDUNILVR,Hindustan Unilever Limited,EQ,Annual General Meeting/Dividend - Rs  19 Per Share,1,15-Jun-2022,-,17-Jun-2022,23-Jun-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-15
+HINDUNILVR,Hindustan Unilever Limited,EQ,Interim Dividend - Rs 17 Per Share,1,01-Nov-2022,02-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-11-01
+HINDUNILVR,Hindustan Unilever Limited,EQ,Annual General Meeting/Dividend - Rs 22 Per Share,1,19-Jun-2023,-,20-Jun-2023,26-Jun-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-19
+HINDUNILVR,Hindustan Unilever Limited,EQ,Interim Dividend - Rs 18 Per Share,1,02-Nov-2023,02-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-02
+HINDUNILVR,Hindustan Unilever Limited,EQ,Annual General Meeting/Dividend - Rs 24 Per Share,1,14-Jun-2024,-,15-Jun-2024,21-Jun-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-14
+HINDUNILVR,Hindustan Unilever Limited,EQ,Interim Dividend - Rs 19 Per Share/Special Dividend - Rs 10 Per Share,1,06-Nov-2024,06-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-11-06
+HINDUNILVR,Hindustan Unilever Limited,EQ,Dividend - Rs 24 Per Share,1,23-Jun-2025,23-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-23
+ICICIBANK,ICICI Bank Limited,EQ, Dividend - Rs 2 Per Share,2,29-Jul-2021,30-Jul-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-29
+ICICIBANK,ICICI Bank Limited,EQ,Dividend - Rs 5 Per Share,2,08-Aug-2022,10-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-08
+ICICIBANK,ICICI Bank Limited,EQ,Dividend - Rs 8 Per Share,2,09-Aug-2023,09-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-09
+ICICIBANK,ICICI Bank Limited,EQ,Dividend - Rs 10 Per Share,2,12-Aug-2024,12-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-12
+ICICIBANK,ICICI Bank Limited,EQ,Dividend - Rs 11 Per Share,2,12-Aug-2025,12-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-12
+INDIGO,InterGlobe Aviation Limited,EQ, Annual General Meeting,10,23-Aug-2021,-,25-Aug-2021,31-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-23
+INDIGO,InterGlobe Aviation Limited,EQ,Annual General Meeting,10,18-Aug-2022,-,20-Aug-2022,26-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-18
+INDIGO,InterGlobe Aviation Limited,EQ,Annual General Meeting,10,17-Aug-2023,-,18-Aug-2023,24-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-17
+INDIGO,InterGlobe Aviation Limited,EQ,Dividend - Rs 10 Per Share,10,13-Aug-2025,13-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-13
+INFY,Infosys Limited,EQ, Interim Dividend - Rs 12 Per Share,5,23-Oct-2020,26-Oct-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-23
+INFY,Infosys Limited,EQ, Annual General Meeting/Dividend - Rs 15 Per Share,5,31-May-2021,01-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-05-31
+INFY,Infosys Limited,EQ, Interim Dividend - Rs 15 Per Sh,5,26-Oct-2021,27-Oct-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-10-26
+INFY,Infosys Limited,EQ,Annual General Meeting/Dividend - Rs 16 Per Share,5,31-May-2022,01-Jun-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-31
+INFY,Infosys Limited,EQ,Interim Dividend - Rs 16.50 Per Share,5,27-Oct-2022,28-Oct-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-10-27
+INFY,Infosys Limited,EQ,Annual General Meeting/Dividend - Rs 17.50 Per Share,5,02-Jun-2023,02-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-02
+INFY,Infosys Limited,EQ,Interim Dividend - Rs 18 Per Share,5,25-Oct-2023,25-Oct-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-10-25
+INFY,Infosys Limited,EQ,Annual General Meeting/Special Dividend - Rs 8 Per Share /Dividend - Rs 20 Per Share,5,31-May-2024,31-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-31
+INFY,Infosys Limited,EQ,Interim Dividend - Rs 21 Per Share,5,29-Oct-2024,29-Oct-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-29
+INFY,Infosys Limited,EQ,Dividend - Rs 22 Per Share,5,30-May-2025,30-May-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-05-30
+ITC,ITC Limited,EQ, Interim Dividend - Rs 5 Per Share,1,22-Feb-2021,23-Feb-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-02-22
+ITC,ITC Limited,EQ, Dividend - Rs 5.75 Per Share,1,10-Jun-2021,11-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-10
+ITC,ITC Limited,EQ,Interim Dividend - Rs 5.25 Per Share,1,14-Feb-2022,15-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-14
+ITC,ITC Limited,EQ,Dividend - Rs 6.25 Per Share,1,26-May-2022,28-May-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-26
+ITC,ITC Limited,EQ,Interim Dividend - Rs  6 Per Share,1,15-Feb-2023,15-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-15
+ITC,ITC Limited,EQ,Dividend - Rs 6.75 Per Share /Special Dividend - Rs 2.75 Per Share,1,30-May-2023,30-May-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-05-30
+ITC,ITC Limited,EQ,Interim Dividend - Rs 6.25 Per Share,1,08-Feb-2024,08-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-08
+ITC,ITC Limited,EQ,Dividend - Rs 7.50 Per Share,1,04-Jun-2024,04-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-04
+ITC,ITC Limited,EQ,Demerger,1,06-Jan-2025,06-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-06
+ITC,ITC Limited,EQ,Interim Dividend - Rs 6.50 Per Share,1,12-Feb-2025,12-Feb-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-02-12
+ITC,ITC Limited,EQ,Dividend - Rs 7.85 Per Share,1,28-May-2025,28-May-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-05-28
+JIOFIN,Jio Financial Services Limited,EQ,Dividend - Re 0.50 Per Share,10,11-Aug-2025,11-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-11
+JSWSTEEL,JSW Steel Limited,EQ, Annual General Meeting/Dividend - Rs 6.50 Per Share,1,05-Jul-2021,-,07-Jul-2021,09-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-05
+JSWSTEEL,JSW Steel Limited,EQ,Annual General Meeting/Dividend - Rs 17.35 Per Share,1,04-Jul-2022,-,06-Jul-2022,08-Jul-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-04
+JSWSTEEL,JSW Steel Limited,EQ,Annual General Meeting/Dividend - Rs 3.40 Per Share,1,11-Jul-2023,-,12-Jul-2023,14-Jul-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-11
+JSWSTEEL,JSW Steel Limited,EQ,Annual General Meeting/Dividend - Rs 7.30 Per Share,1,09-Jul-2024,-,10-Jul-2024,12-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-09
+JSWSTEEL,JSW Steel Limited,EQ,Dividend - Rs 2.80 Per Share,1,08-Jul-2025,08-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-08
+KOTAKBANK,Kotak Mahindra Bank Limited,EQ, Dividend - Rs 0.90 Per Share,5,11-Aug-2021,12-Aug-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-11
+KOTAKBANK,Kotak Mahindra Bank Limited,EQ,Dividend - Rs 1.10 Per Share,5,11-Aug-2022,12-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-11
+KOTAKBANK,Kotak Mahindra Bank Limited,EQ,Dividend - Rs 1.50 Per Sh,5,04-Aug-2023,04-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-04
+KOTAKBANK,Kotak Mahindra Bank Limited,EQ,Dividend - Rs 2 Per Share,5,19-Jul-2024,19-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-19
+KOTAKBANK,Kotak Mahindra Bank Limited,EQ,Dividend - Rs 2.50 Per Share,5,18-Jul-2025,18-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-18
+LT,Larsen & Toubro Limited,EQ, Special Dividend - Rs 18 Per Share,2,04-Nov-2020,05-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-11-04
+LT,Larsen & Toubro Limited,EQ, Annual General Meeting/Dividend - Rs 18 Per Share,2,28-Jul-2021,-,30-Jul-2021,05-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-28
+LT,Larsen & Toubro Limited,EQ,Dividend - Rs 22 Per Share,2,21-Jul-2022,22-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-21
+LT,Larsen & Toubro Limited,EQ,Dividend - Rs 24 Per Share,2,02-Aug-2023,02-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-02
+LT,Larsen & Toubro Limited,EQ,Special Dividend - Rs 6 Per Share,2,02-Aug-2023,02-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-02
+LT,Larsen & Toubro Limited,EQ,Buy Back,2,12-Sep-2023,12-Sep-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-09-12
+LT,Larsen & Toubro Limited,EQ,Dividend - Rs 28 Per Share,2,20-Jun-2024,20-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-20
+LT,Larsen & Toubro Limited,EQ,Dividend - Rs 34 Per Share,2,03-Jun-2025,03-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-03
+M&M,Mahindra & Mahindra Limited,EQ, Annual General Meeting/Dividend - Rs 8.75 Per Share,5,15-Jul-2021,-,17-Jul-2021,06-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-15
+M&M,Mahindra & Mahindra Limited,EQ,Annual General Meeting/Dividend - Rs 11.55 Per Share,5,14-Jul-2022,-,16-Jul-2022,05-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-14
+M&M,Mahindra & Mahindra Limited,EQ,Annual General Meeting/Dividend - Rs 16.25 Per Share,5,14-Jul-2023,-,15-Jul-2023,04-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-14
+M&M,Mahindra & Mahindra Limited,EQ,Annual General Meeting/Dividend - Rs 21.10 Per Share,5,05-Jul-2024,-,06-Jul-2024,31-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-05
+M&M,Mahindra & Mahindra Limited,EQ,Dividend - Rs 25.30 Per Share,5,04-Jul-2025,04-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-04
+MARUTI,Maruti Suzuki India Limited,EQ, Dividend - Rs 45 Per Share,5,05-Aug-2021,-,07-Aug-2021,24-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-05
+MARUTI,Maruti Suzuki India Limited,EQ,Dividend - Rs 60 Per Share,5,03-Aug-2022,-,05-Aug-2022,31-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-03
+MARUTI,Maruti Suzuki India Limited,EQ,Dividend - Rs 90 Per Share,5,03-Aug-2023,-,04-Aug-2023,29-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-03
+MARUTI,Maruti Suzuki India Limited,EQ,Dividend - Rs 125 Per Share,5,02-Aug-2024,-,03-Aug-2024,27-Aug-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-02
+MARUTI,Maruti Suzuki India Limited,EQ,Dividend - Rs 135 Per Share,5,01-Aug-2025,01-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-01
+MAXHEALTH,Max Healthcare Institute Limited,EQ,Dividend - Re 1 Per Share,10,08-Sep-2023,08-Sep-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-09-08
+MAXHEALTH,Max Healthcare Institute Limited,EQ,Dividend - Rs 1.5 Per Share,10,23-Aug-2024,23-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-23
+MAXHEALTH,Max Healthcare Institute Limited,EQ,Dividend - Rs 1.50 Per Share,10,04-Jul-2025,04-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-04
+NESTLEIND,Nestle India Limited,EQ, Interim Dividned - Rs 135 Per Share,1,29-Oct-2020,02-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-29
+NESTLEIND,Nestle India Limited,EQ, Interim Dividend - Rs 25 Per Share,1,29-Apr-2021,-,01-May-2021,07-May-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-04-29
+NESTLEIND,Nestle India Limited,EQ, Annual General Meeting/Dividend - Rs 65 Per Share,1,29-Apr-2021,-,01-May-2021,07-May-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-04-29
+NESTLEIND,Nestle India Limited,EQ, Interim Dividend - Rs 110 Per Share,1,26-Oct-2021,27-Oct-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-10-26
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs 25 Per Sh/Dividend - Rs 65 Per Share,1,21-Apr-2022,22-Apr-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-04-21
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs 120 Per Share,1,31-Oct-2022,01-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-10-31
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs  27 Per Share,1,21-Apr-2023,21-Apr-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-04-21
+NESTLEIND,Nestle India Limited,EQ,Final Dividend - Rs 75 Per Share,1,21-Apr-2023,21-Apr-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-04-21
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs 140 Per Share,1,01-Nov-2023,01-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-01
+NESTLEIND,Nestle India Limited,EQ,Face Value Split (Sub-Division) - From Rs10/- Per Share To Re 1/- Per Share,1,05-Jan-2024,05-Jan-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-01-05
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs 7 Per Share,1,15-Feb-2024,15-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-15
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs 2.75 Per Share,1,16-Jul-2024,16-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-16
+NESTLEIND,Nestle India Limited,EQ,Dividend - Rs 8.50 Per Share,1,16-Jul-2024,16-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-16
+NESTLEIND,Nestle India Limited,EQ,Interim Dividend - Rs 14.25 Per Share,1,07-Feb-2025,07-Feb-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-02-07
+NESTLEIND,Nestle India Limited,EQ,Dividend - Rs 10 Per Share,1,04-Jul-2025,04-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-04
+NESTLEIND,Nestle India Limited,EQ,Bonus 1:1,1,08-Aug-2025,08-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-08
+NTPC,NTPC Limited,EQ, Buy-Back,10,12-Nov-2020,13-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-11-12
+NTPC,NTPC Limited,EQ, Interim Dividend - Rs 3 Per Share,10,11-Feb-2021,12-Feb-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-02-11
+NTPC,NTPC Limited,EQ, Dividend - Rs 3.15 Per Share,10,08-Sep-2021,10-Sep-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-08
+NTPC,NTPC Limited,EQ, Annual General Meeting,10,20-Sep-2021,-,22-Sep-2021,28-Sep-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-20
+NTPC,NTPC Limited,EQ,Interim Dividend - Rs 4 Per Share,10,03-Feb-2022,05-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-03
+NTPC,NTPC Limited,EQ,Dividend - Rs 3 Per Share,10,10-Aug-2022,11-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-10
+NTPC,NTPC Limited,EQ,Interim Dividend - Rs 4.25 Per Share,10,03-Feb-2023,04-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-03
+NTPC,NTPC Limited,EQ,Dividend - Rs 3 Per Share,10,11-Aug-2023,11-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-11
+NTPC,NTPC Limited,EQ,Interim Dividend - Rs 2.25 Per Share,10,03-Nov-2023,04-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-03
+NTPC,NTPC Limited,EQ,Interim Dividend - Rs 2.25 Per Share,10,06-Feb-2024,06-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-06
+NTPC,NTPC Limited,EQ,Dividend - Rs 3.25 Per Share,10,07-Aug-2024,07-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-07
+NTPC,NTPC Limited,EQ,Interim Dividend - Rs 2.50 Per Share,10,31-Oct-2024,02-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-31
+NTPC,NTPC Limited,EQ,Interim Dividend - Rs 2.50 Per Share,10,31-Jan-2025,31-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-31
+NTPC,NTPC Limited,EQ,Dividend - Rs 3.35 Per Share,10,04-Sep-2025,04-Sep-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-09-04
+ONGC,Oil & Natural Gas Corporation Limited,EQ, Interim Dividend - Rs 1.75 Per Share,5,17-Feb-2021,20-Feb-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-02-17
+ONGC,Oil & Natural Gas Corporation Limited,EQ, Dividend - Rs 1.85 Per Share,5,08-Sep-2021,10-Sep-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-08
+ONGC,Oil & Natural Gas Corporation Limited,EQ, Interim Dividend - Rs 5.50 Per Share,5,22-Nov-2021,23-Nov-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-11-22
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 1.75 Per Share,5,21-Feb-2022,22-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-21
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Dividend - Rs 3.25 Per Share,5,18-Aug-2022,19-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-18
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 6.75 Per Share,5,21-Nov-2022,22-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-11-21
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 4 Per Share,5,24-Feb-2023,24-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-24
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Dividend - Re 0.50 Per Share,5,18-Aug-2023,18-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-18
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 5.75 Per Share,5,21-Nov-2023,21-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-21
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 4 Per Share,5,16-Feb-2024,17-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-16
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Dividend - Rs 2.50 Per Share,5,23-Aug-2024,23-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-23
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 6 Per Share,5,19-Nov-2024,20-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-11-19
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Interim Dividend - Rs 5 Per Share,5,07-Feb-2025,07-Feb-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-02-07
+ONGC,Oil & Natural Gas Corporation Limited,EQ,Dividend - Rs 1.25 Per Share,5,04-Sep-2025,04-Sep-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-09-04
+POWERGRID,Power Grid Corporation of India Limited,EQ, Interim Dividend - Rs 5 Per Share,10,17-Dec-2020,19-Dec-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-12-17
+POWERGRID,Power Grid Corporation of India Limited,EQ, Interim Dividend - Rs 4 Per Share,10,08-Mar-2021,09-Mar-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-03-08
+POWERGRID,Power Grid Corporation of India Limited,EQ, Bonus 1:3,10,29-Jul-2021,30-Jul-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-29
+POWERGRID,Power Grid Corporation of India Limited,EQ, Annual General Meeting/Dividend - Rs 3 Per Share,10,08-Sep-2021,-,10-Sep-2021,24-Sep-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-09-08
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 4 Per Share/ Special Dividend - Rs 3 Per Share,10,22-Dec-2021,23-Dec-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-12-22
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 5.50 Per Share,10,16-Feb-2022,17-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-16
+POWERGRID,Power Grid Corporation of India Limited,EQ,Annual General Meeting/Dividend - Rs 2.25 Per Share,10,19-Aug-2022,22-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-19
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 5 Per Share,10,14-Nov-2022,15-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-11-14
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 5 Per Share,10,08-Feb-2023,08-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-08
+POWERGRID,Power Grid Corporation of India Limited,EQ,Dividend - Rs 4.75 Per Share,10,08-Aug-2023,08-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-08
+POWERGRID,Power Grid Corporation of India Limited,EQ,Bonus 1:3,10,12-Sep-2023,12-Sep-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-09-12
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 4 Per Share,10,16-Nov-2023,16-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-16
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 4.50 Per Share,10,15-Feb-2024,15-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-15
+POWERGRID,Power Grid Corporation of India Limited,EQ,Annual General Meeting/Dividend - Rs 2.75 Per Share,10,16-Aug-2024,16-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-16
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 4.50 Per Share,10,14-Nov-2024,14-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-11-14
+POWERGRID,Power Grid Corporation of India Limited,EQ,Interim Dividend - Rs 3.25 Per Share,10,07-Feb-2025,07-Feb-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-02-07
+POWERGRID,Power Grid Corporation of India Limited,EQ,Dividend - Rs 1.25 Per Share,10,19-Aug-2025,19-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-19
+RELIANCE,Reliance Industries Limited,EQ, Dividend - Rs 7 Per Share,10,11-Jun-2021,14-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-11
+RELIANCE,Reliance Industries Limited,EQ,Dividend - Rs 8 Per Share,10,18-Aug-2022,19-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-18
+RELIANCE,Reliance Industries Limited,EQ,Demerger,10,20-Jul-2023,20-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-20
+RELIANCE,Reliance Industries Limited,EQ,Dividend - Rs 9 Per Share,10,21-Aug-2023,21-Aug-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-08-21
+RELIANCE,Reliance Industries Limited,EQ,Dividend - Rs 10 Per Share,10,19-Aug-2024,19-Aug-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-08-19
+RELIANCE,Reliance Industries Limited,EQ,Bonus 1:1,10,28-Oct-2024,28-Oct-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-28
+RELIANCE,Reliance Industries Limited,EQ,Dividend - Rs 5.5 Per Share,10,14-Aug-2025,14-Aug-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-08-14
+SBILIFE,SBI Life Insurance Company Limited,EQ, Interim Dividend - Rs 2.5 Per Share,10,05-Apr-2021,06-Apr-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-04-05
+SBILIFE,SBI Life Insurance Company Limited,EQ,Interim Dividend - Rs 2 Per Share,10,29-Mar-2022,30-Mar-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-03-29
+SBILIFE,SBI Life Insurance Company Limited,EQ,Interim Dividend - Rs 2.50 Per Share,10,16-Mar-2023,16-Mar-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-03-16
+SBILIFE,SBI Life Insurance Company Limited,EQ,Interim Dividend - Rs 2.70 Per Share,10,15-Mar-2024,16-Mar-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-03-15
+SBILIFE,SBI Life Insurance Company Limited,EQ,Interim Dividend - Rs 2.70 Per Share,10,07-Mar-2025,07-Mar-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-03-07
+SBIN,State Bank of India,EQ, Dividend - Rs 4 Per Share,1,03-Jun-2021,04-Jun-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-03
+SBIN,State Bank of India,EQ,Dividend - Rs 7.10 Per Share,1,25-May-2022,-,27-May-2022,31-May-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-25
+SBIN,State Bank of India,EQ,Dividend - Rs 11.30 Per Share,1,31-May-2023,-,01-Jun-2023,05-Jun-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-05-31
+SBIN,State Bank of India,EQ,Dividend - Rs 13.70 Per Share,1,22-May-2024,22-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-22
+SBIN,State Bank of India,EQ,Dividend - Rs 15.90 Per Share,1,16-May-2025,16-May-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-05-16
+SHRIRAMFIN,Shriram Finance Limited,EQ, Interim Dividend - Rs 6 Per Share,2,09-Nov-2020,10-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-11-09
+SHRIRAMFIN,Shriram Finance Limited,EQ, Interim Dividend - Rs 6 Per Share,2,05-Apr-2021,06-Apr-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-04-05
+SHRIRAMFIN,Shriram Finance Limited,EQ, Annual General Meeting/Dividend - Rs 6 Per Share,2,16-Jun-2021,-,18-Jun-2021,24-Jun-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-16
+SHRIRAMFIN,Shriram Finance Limited,EQ, Interim Dividend - Rs 8 Per Share,2,09-Nov-2021,10-Nov-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-11-09
+SHRIRAMFIN,Shriram Finance Limited,EQ,Interim Dividend - Rs 12 Per Share,2,11-Mar-2022,14-Mar-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-03-11
+SHRIRAMFIN,Shriram Finance Limited,EQ,Annual General Meeting,2,15-Jun-2022,-,17-Jun-2022,23-Jun-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-15
+SHRIRAMFIN,Shriram Finance Limited,EQ,Interim Dividend - Rs 15 Per Share,2,03-Jan-2023,04-Jan-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-01-03
+SHRIRAMFIN,Shriram Finance Limited,EQ,Annual General Meeting/Dividend - Rs 20 Per Share,2,16-Jun-2023,-,17-Jun-2023,23-Jun-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-16
+SHRIRAMFIN,Shriram Finance Limited,EQ,Interim Dividend - Rs 20 Per Share,2,06-Nov-2023,06-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-06
+SHRIRAMFIN,Shriram Finance Limited,EQ,Interim Dividend - Rs 10 Per Share,2,06-Feb-2024,06-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-06
+SHRIRAMFIN,Shriram Finance Limited,EQ,Annual General Meeting/Dividend - Rs  15 Per Share,2,23-Jul-2024,-,24-Jul-2024,30-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-23
+SHRIRAMFIN,Shriram Finance Limited,EQ,Interim Dividend - Rs 22 Per Share,2,07-Nov-2024,07-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-11-07
+SHRIRAMFIN,Shriram Finance Limited,EQ,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,2,10-Jan-2025,10-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-10
+SHRIRAMFIN,Shriram Finance Limited,EQ,Interim Dividend - Rs 2.50 Per Share,2,31-Jan-2025,31-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-31
+SHRIRAMFIN,Shriram Finance Limited,EQ,Dividend - Rs 3 Per Share,2,11-Jul-2025,11-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-11
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ, Interim Dividend - Rs 5.50 Per Share,1,09-Feb-2021,10-Feb-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-02-09
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ, Annual General Meeting/Dividend - Rs 2 Per Share,1,23-Aug-2021,-,25-Aug-2021,31-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-23
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Interim Dividend - Rs 7 Per Share,1,09-Feb-2022,10-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-09
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Dividend - Rs 3 Per Share,1,19-Aug-2022,22-Aug-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-19
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Interim Dividend - Rs 7.50 Per Share,1,08-Feb-2023,08-Feb-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-02-08
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Dividend - Rs 4 Per Share,1,28-Jul-2023,28-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-28
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Interim Dividend - Rs 8.50 Per Share,1,09-Feb-2024,09-Feb-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-02-09
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Dividend - Rs 5 Per Share,1,12-Jul-2024,12-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-12
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Interim Dividend - Rs 10.50 Per Share,1,06-Feb-2025,06-Feb-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-02-06
+SUNPHARMA,Sun Pharmaceutical Industries Limited,EQ,Dividend - Rs 5.50 Per Share,1,07-Jul-2025,07-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-07
+TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ, Annual General Meeting/Dividend - Rs 4.05 Per Share,1,10-Jun-2021,-,12-Jun-2021,18-Jun-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-10
+TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ,Annual General Meeting/Dividend - Rs  6.05 Per Share,1,09-Jun-2022,-,11-Jun-2022,17-Jun-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-09
+TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ,Annual General Meeting/Dividend - Rs 8.45 Per Share,1,19-May-2023,-,20-May-2023,26-May-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-05-19
+TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ,Dividend - Rs 7.75 Per Share,1,24-May-2024,24-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-24
+TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ,Rights 1:26 @ Premium Rs 817/-,1,26-Jul-2024,27-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-26
+TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ,Dividend - Rs 8.25 Per Share,1,29-May-2025,29-May-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-05-29
+TATAMOTORS,Tata Motors Limited,EQ,Dividend - Rs 2 Per Share,2,28-Jul-2023,-,29-Jul-2023,08-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-28
+TATAMOTORS,Tata Motors Limited,EQ,Dividend - Rs 3 Per Share & Special Dividend - Rs 3 Per Share,2,11-Jun-2024,11-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-11
+TATAMOTORS,Tata Motors Limited,EQ,Dividend - Rs 6 Per Share,2,04-Jun-2025,04-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-04
+TATASTEEL,Tata Steel Limited,EQ, Annual General Meeting/Dividend - Rs 25 Per Share,1,17-Jun-2021,-,19-Jun-2021,30-Jun-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-06-17
+TATASTEEL,Tata Steel Limited,EQ,Annual General Meeting/Dividend - Rs  51 Per Share,1,15-Jun-2022,-,17-Jun-2022,28-Jun-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-06-15
+TATASTEEL,Tata Steel Limited,EQ,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share,1,28-Jul-2022,29-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-28
+TATASTEEL,Tata Steel Limited,EQ,Annual General Meeting/Dividend - Rs 3.60 Per Share,1,22-Jun-2023,-,23-Jun-2023,05-Jul-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-22
+TATASTEEL,Tata Steel Limited,EQ,Dividend - Rs 3.60 Per Share,1,21-Jun-2024,21-Jun-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-21
+TATASTEEL,Tata Steel Limited,EQ,Dividend - Rs 3.60 Per Share,1,06-Jun-2025,06-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-06
+TCS,Tata Consultancy Services Limited,EQ, Interim Dividend - Rs 12 Per Share,1,14-Oct-2020,15-Oct-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-14
+TCS,Tata Consultancy Services Limited,EQ, Buyback,1,26-Nov-2020,28-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-11-26
+TCS,Tata Consultancy Services Limited,EQ, Interim Dividend - Rs 6 Per Share,1,14-Jan-2021,16-Jan-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-01-14
+TCS,Tata Consultancy Services Limited,EQ, Dividend - Rs 15 Per Share,1,25-May-2021,27-May-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-05-25
+TCS,Tata Consultancy Services Limited,EQ, Interim Dividend - Rs 7 Per Share,1,15-Jul-2021,16-Jul-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-15
+TCS,Tata Consultancy Services Limited,EQ, Interim Dividend - Rs 7 Per Share,1,14-Oct-2021,19-Oct-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-10-14
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 7 Per Share,1,19-Jan-2022,20-Jan-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-01-19
+TCS,Tata Consultancy Services Limited,EQ,Buyback,1,22-Feb-2022,23-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-22
+TCS,Tata Consultancy Services Limited,EQ,Dividend - Rs 22 Per Share,1,25-May-2022,26-May-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-25
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend- Rs 8 Per Share,1,14-Jul-2022,16-Jul-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-14
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 8 Per Share,1,17-Oct-2022,18-Oct-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-10-17
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 8 Per Share Special Dividend - Rs 67 Per Share,1,16-Jan-2023,17-Jan-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-01-16
+TCS,Tata Consultancy Services Limited,EQ,Dividend - Rs 24 Per Share,1,15-Jun-2023,15-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-15
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 9 Per Share,1,20-Jul-2023,20-Jul-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-20
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 9 Per Share,1,19-Oct-2023,19-Oct-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-10-19
+TCS,Tata Consultancy Services Limited,EQ,Buy Back,1,24-Nov-2023,25-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-24
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 9 Per Share Special Dividend - Rs 18 Per Share,1,19-Jan-2024,19-Jan-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-01-19
+TCS,Tata Consultancy Services Limited,EQ,Dividend - Rs 28 Per Share,1,16-May-2024,16-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-16
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 10 Per Share,1,19-Jul-2024,20-Jul-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-19
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 10 Per Share,1,18-Oct-2024,18-Oct-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-18
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 10 Per Share Special Dividend - Rs 66 Per Share,1,17-Jan-2025,17-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-17
+TCS,Tata Consultancy Services Limited,EQ,Dividend - Rs 30 Per Share,1,04-Jun-2025,04-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-04
+TCS,Tata Consultancy Services Limited,EQ,Interim Dividend - Rs 11 Per Share,1,16-Jul-2025,16-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-16
+TECHM,Tech Mahindra Limited,EQ, Special Dividend - Rs 15 Per Share,5,29-Oct-2020,02-Nov-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-10-29
+TECHM,Tech Mahindra Limited,EQ, Annual General Meeting/Dividend - Rs 15 Per Share Special Dividend 15 Per Share,5,23-Jul-2021,-,27-Jul-2021,30-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-23
+TECHM,Tech Mahindra Limited,EQ, Special Dividend - Rs 15 Per Share,5,02-Nov-2021,05-Nov-2021,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2021-11-02
+TECHM,Tech Mahindra Limited,EQ,Annual General Meeting/Special Dividend - Rs 15 Per Share/Dividend - Rs 15 Per Share,5,21-Jul-2022,-,23-Jul-2022,26-Jul-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-21
+TECHM,Tech Mahindra Limited,EQ,Special Dividend - Rs 18 Per Share,5,09-Nov-2022,10-Nov-2022,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2022-11-09
+TECHM,Tech Mahindra Limited,EQ,Annual General Meeting/Dividend - Rs  32 Per Share,5,21-Jul-2023,-,22-Jul-2023,27-Jul-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-21
+TECHM,Tech Mahindra Limited,EQ,Interim Dividend - Rs 12 Per Share,5,02-Nov-2023,02-Nov-2023,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2023-11-02
+TECHM,Tech Mahindra Limited,EQ,Annual General Meeting/Dividend - Rs 28 Per Share,5,19-Jul-2024,-,20-Jul-2024,26-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-19
+TECHM,Tech Mahindra Limited,EQ,Interim Dividend - Rs 15 Per Share,5,31-Oct-2024,01-Nov-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-10-31
+TECHM,Tech Mahindra Limited,EQ,Dividend - Rs 30 Per Share,5,04-Jul-2025,04-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-04
+TITAN,Titan Company Limited,EQ, Annual General Meeting/Dividend - Rs 4 Per Share,1,22-Jul-2021,-,24-Jul-2021,02-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-22
+TITAN,Titan Company Limited,EQ,Annual General Meeting/Dividend - Rs 7.50 Per Share,1,08-Jul-2022,-,12-Jul-2022,26-Jul-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-08
+TITAN,Titan Company Limited,EQ,Annual General Meeting/Dividend - Rs 10 Per Share,1,13-Jul-2023,-,14-Jul-2023,01-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-13
+TITAN,Titan Company Limited,EQ,Annual General Meeting/Dividend - Rs 11 Per Share,1,27-Jun-2024,-,28-Jun-2024,12-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-06-27
+TITAN,Titan Company Limited,EQ,Dividend - Rs 11 Per Share,1,08-Jul-2025,08-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-08
+TRENT,Trent Limited,EQ, Annual General Meeting/Dividend - Re 0.60 Per Share,1,09-Jul-2021,-,13-Jul-2021,15-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-09
+TRENT,Trent Limited,EQ,Interim Dividend - Rs 0.60 Per Share,1,22-Feb-2022,23-Feb-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-02-22
+TRENT,Trent Limited,EQ,Dividend- Rs 1.1 Per Share,1,20-May-2022,23-May-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-05-20
+TRENT,Trent Limited,EQ,Dividend - Rs 2.20 Per Share,1,25-May-2023,25-May-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-05-25
+TRENT,Trent Limited,EQ,Dividend - Rs 3.20 Per Share,1,22-May-2024,22-May-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-05-22
+TRENT,Trent Limited,EQ,Dividend - Rs 5 Per Share,1,12-Jun-2025,12-Jun-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-06-12
+ULTRACEMCO,UltraTech Cement Limited,EQ, Annual General Meeting/Dividend - Rs 37 Per Share,10,02-Aug-2021,-,04-Aug-2021,18-Aug-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-08-02
+ULTRACEMCO,UltraTech Cement Limited,EQ,Annual General Meeting/Dividend - Rs 38 Per Share,10,02-Aug-2022,-,04-Aug-2022,17-Aug-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-08-02
+ULTRACEMCO,UltraTech Cement Limited,EQ,Annual General Meeting/Dividend - Rs  38 Per Share,10,27-Jul-2023,-,28-Jul-2023,11-Aug-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-27
+ULTRACEMCO,UltraTech Cement Limited,EQ,Annual General Meeting/Dividend - Rs 70 Per Share,10,30-Jul-2024,-,31-Jul-2024,14-Aug-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-30
+ULTRACEMCO,UltraTech Cement Limited,EQ,Dividend - Rs 77.50 Per Sh,10,25-Jul-2025,25-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-25
+WIPRO,Wipro Limited,EQ, Buyback,2,10-Dec-2020,11-Dec-2020,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2020-12-10
+WIPRO,Wipro Limited,EQ, Interim Dividend - Re 1 Per Share,2,22-Jan-2021,25-Jan-2021,-,-,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-01-22
+WIPRO,Wipro Limited,EQ, Annual General Meeting,2,08-Jul-2021,-,12-Jul-2021,13-Jul-2021,08-10-2020,08-10-2021,CF-CA-equities-08-10-2020-to-08-10-2021.csv,2021-07-08
+WIPRO,Wipro Limited,EQ,Interim Dividend - Re 1 Per Share,2,21-Jan-2022,24-Jan-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-01-21
+WIPRO,Wipro Limited,EQ,Interim Dividend - Rs 5 Per Share,2,05-Apr-2022,06-Apr-2022,-,-,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-04-05
+WIPRO,Wipro Limited,EQ,Annual General Meeting,2,14-Jul-2022,-,18-Jul-2022,19-Jul-2022,08-10-2021,08-10-2022,CF-CA-equities-08-10-2021-to-08-10-2022.csv,2022-07-14
+WIPRO,Wipro Limited,EQ,Interim Dividend - Re  1 Per Share,2,24-Jan-2023,25-Jan-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-01-24
+WIPRO,Wipro Limited,EQ,Buy Back,2,16-Jun-2023,16-Jun-2023,-,-,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-06-16
+WIPRO,Wipro Limited,EQ,Annual General Meeting,2,10-Jul-2023,-,11-Jul-2023,12-Jul-2023,08-10-2022,08-10-2023,CF-CA-equities-08-10-2022-to-08-10-2023.csv,2023-07-10
+WIPRO,Wipro Limited,EQ,Interim Dividend - Re 1 Per Share,2,24-Jan-2024,24-Jan-2024,-,-,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-01-24
+WIPRO,Wipro Limited,EQ,Annual General Meeting,2,16-Jul-2024,-,17-Jul-2024,18-Jul-2024,08-10-2023,08-10-2024,CF-CA-equities-08-10-2023-to-08-10-2024.csv,2024-07-16
+WIPRO,Wipro Limited,EQ,Bonus 1:1,2,03-Dec-2024,03-Dec-2024,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2024-12-03
+WIPRO,Wipro Limited,EQ,Interim Dividend - Rs 6 Per Share,2,28-Jan-2025,28-Jan-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-01-28
+WIPRO,Wipro Limited,EQ,Interim Dividend - Rs 5 Per Share,2,28-Jul-2025,28-Jul-2025,-,-,08-10-2024,08-10-2025,CF-CA-equities-08-10-2024-to-08-10-2025.csv,2025-07-28
